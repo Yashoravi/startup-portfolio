@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Solutions - Startup Portfolio</title>
+  
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    .navbar {
+      box-shadow: 0 2px 6px rgba(130, 68, 68, 0.1);
+    }
+
+    /* Hero Section */
+    #hero {
+      background: url('img/img4.jpg') center/cover no-repeat;
+      color: #fff;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+    #hero::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(121, 119, 139, 0.5);
+    }
+    #hero .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 0;
+      background: #4495e6;
+    }
+
+    /* Mission Section */
+.mission-section {
+  height: 80vh;
+  background: url('img/img10.png') center/cover no-repeat;
+  position: relative;
+  
+  color: black !important;
+}
+
+/* Vision Section */
+.vision-section{
+height: 80vh;
+  background: url('img/img11.jpg') center/cover no-repeat;
+  position: relative;
+  
+  color: black !important;
+}
+
+/* Dark overlay (important 🔥) */
+.mission-section::after,
+.vision-section::after {
+  content: '';
+  position: absolute;
+  top: 30;
+  left: 30;
+  width: 90%;
+  height: 50%;
+  color: black;
+  
+  margin-right:
+   40;
+  background: rgba(241, 237, 237, 0.5);
+}
+
+/* Content above overlay */
+.mission-section .container,
+.vision-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+
+    h2 {
+      margin-bottom: 40px;
+
+    }
+
+    /* Services Icons */
+    .service-icon {
+      font-size: 3rem;
+      color: #0d6efd;
+      margin-bottom: 20px;
+    }
+
+    /* Contact Form */
+    #contact input, #contact textarea {
+      margin-bottom: 15px;
+      background: #fbfcfc;
+    }
+
+    /* Footer */
+    footer {
+      background: #f8f9fa;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    /* Smooth animation */
+    .fade-in {
+      opacity: 0;
+      animation: fadeIn 1.5s forwards;
+    }
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Tech Solutions</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content container">
+      <h1 class="display-4 fw-bold fade-in">Innovative Tech & Digital Solutions</h1>
+      <p class="lead fade-in">We help startups grow with web development, UI/UX design & digital marketing</p>
+      <a href="#services" class="btn btn-primary btn-lg mt-3 fade-in">Explore Services</a>
+    </div>
+  </section>
+
+
+  <!-- About Section -->
+<section id="about" class="mt-5 pt-5 text-center">
+  <div class="container">
+    <h2><b>About Us</b></h2>
+    <p class="lead">
+      TechNova Solutions is a modern startup specializing in web development, UI/UX design, and digital marketing.
+    </p>
+  </div>
+</section>
+
+<!-- Mission Section -->
+<section class="mission-section d-flex align-items-center text-white">
+  <div class="container text-center">
+    <h2><b>Our Mission</b></h2>
+    <p class="lead">
+      To empower startups with innovative digital solutions and help them grow through technology and creativity.
+    </p>
+  </div>
+</section>
+
+<!-- Vision Section -->
+<section class="vision-section d-flex align-items-center text-white">
+  <div class="container text-center">
+    <h2><b>Our Vission</b></h2>
+    <p class="lead">
+      To become a globally recognized digital partner delivering impactful and creative tech solutions.
+    </p>
+  </div>
+</section>
+
+  
+
+  <!-- Services Section -->
+  <section id="services" class="bg-light">
+    <div class="container text-center">
+      <h2>Our Services</h2>
+      <div class="row mt-5">
+        <div class="col-md-4 fade-in">
+          <div class="service-icon"><i class="bi bi-code-slash"></i></div>
+          <h5>Web Development</h5>
+          <p>Responsive and modern websites using HTML, CSS, JavaScript & Bootstrap.</p>
+        </div>
+        <div class="col-md-4 fade-in">
+          <div class="service-icon"><i class="bi bi-palette"></i></div>
+          <h5>UI/UX Design</h5>
+          <p>Creative user interface designs to enhance user experience and engagement.</p>
+        </div>
+        <div class="col-md-4 fade-in">
+          <div class="service-icon"><i class="bi bi-megaphone"></i></div>
+          <h5>Digital Marketing</h5>
+          <p>Social media, SEO, and campaigns to grow your brand effectively online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="text-center">Contact Us</h2>
+      <form id="contactForm" class="mt-4 needs-validation" novalidate>
+        <div class="mb-3">
+          <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+          <div class="invalid-feedback">Please enter your name.</div>
+        </div>
+        <div class="mb-3">
+          <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+          <div class="invalid-feedback">Please enter a valid email.</div>
+        </div>
+        <div class="mb-3">
+          <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
+          <div class="invalid-feedback">Please enter your message.</div>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 Tech Solutions. All rights reserved.
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JavaScript for Form Validation & Smooth Scroll -->
+  <script>
+    // Bootstrap form validation
+    (function () {
+      'use strict';
+      var forms = document.querySelectorAll('.needs-validation');
+      Array.prototype.slice.call(forms).forEach(function (form) {
+        form.addEventListener('submit', function (event) {
+          if (!form.checkValidity()) {
+            event.preventDefault();
+            event.stopPropagation();
+          } else {
+            alert('Thank you for your message! We will get back to you soon.');
+          }
+          form.classList.add('was-validated');
+        }, false);
+      });
+    })();
+
+    // Smooth scrolling for navbar links
+    document.querySelectorAll('a.nav-link').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+</body>
+</html>
